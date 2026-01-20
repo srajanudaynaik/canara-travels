@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Travel AI",
+  "description": "A high-end AI-powered travel platform offering personalized itineraries, real-time search grounding, and a multi-modal voice concierge.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
